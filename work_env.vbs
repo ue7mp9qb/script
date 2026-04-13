@@ -20,8 +20,5 @@ WshShell.Run """C:\Program Files\TTime\TTime.exe""", 0
 ' Run TurboTop
 WshShell.Run """C:\Program Files (x86)\TurboTop\TurboTop.exe""", 0
 
-' Run MEGA
-WshShell.Run """C:\Users\null\AppData\Local\MEGAsync\MEGAsync.exe""", 0
-
 ' Destroy
 Set WshShell = Nothing
